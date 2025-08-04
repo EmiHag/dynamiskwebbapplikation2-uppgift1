@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kursöversikt</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    
+</head>
+<body>
+    <h1>Kursöversikt</h1>
+ <template id="template-courses">
+    <div class="card">
+        <div><img></div>
+        <div class="title-row"> 
+               <li> Kursnamn:<span class="courseName"></span>   </li>
+              <li>Skola:<span class="school"></span></li>
+              <li> Poäng:<span class="credit"></span></li>
+              <li> Start vecka:<span class="startWeek"></span></li>
+              <li>Slut vecka:<span class="endWeek"></span></li>
+        </div>
+</template>
+
+<div id="courses"></div>   
+
+<button id="quizButton">Quiz</button>
+
+
+    <script src="kursI.js"></script>
+</body>
+</html>

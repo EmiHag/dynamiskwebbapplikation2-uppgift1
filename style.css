@@ -1,0 +1,96 @@
+/* Gemensamma stilar för alla sidor */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8f9fa; 
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #fff; 
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); 
+  border-radius: 10px; 
+}
+
+h1 {
+  text-align: center;
+}
+
+button {
+  background-color: #007bff;
+  color: white;
+  transition: background-color 0.3s ease; 
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  width: 100%;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+/* Stilar för inloggningssidan */
+#login-form {
+  margin-top: 20px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+input[type="text"],
+input[type="password"] {
+  width: 100%;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+/* Stilar för kursöversiktssidan */
+.card {
+  background-color: #fff; 
+  border-radius: 10px; 
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.1); 
+  margin: 20px auto;
+  padding: 20px;
+  max-width: 600px; 
+}
+
+.card img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto 20px; 
+}
+
+.title-row {
+  list-style-type: none; 
+  padding: 0;
+  margin: 0;
+}
+
+.title-row li {
+  margin-bottom: 10px; 
+}
+
+#quizButton:hover {
+  background-color: #0056b3;
+}
+
+#quiz-container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #fff; 
+  border-radius: 10px; 
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.1); 
+}
